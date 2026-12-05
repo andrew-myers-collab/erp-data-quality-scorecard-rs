@@ -1,0 +1,5 @@
+/target/
+/demo_out/
+scorecard.json
+report.html
+*.db-journal

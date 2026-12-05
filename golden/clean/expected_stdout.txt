@@ -1,0 +1,14 @@
+As of: 2026-03-31
+Overall score: 100.0  Grade: A
+Dimensions:
+  Completeness: 100.0
+  Consistency: 100.0
+  Timeliness: 100.0
+  Uniqueness: 100.0
+  Validity: 100.0
+Worst 5 checks (by weight x points lost):
+  DQ001:moves.ref  0 of 5 failing  score 100.0
+  DQ001:moves.start_date  0 of 5 failing  score 100.0
+  DQ001:parts.sku  0 of 4 failing  score 100.0
+  DQ001:parts.uom  0 of 4 failing  score 100.0
+  DQ002:parts.sku  0 of 4 failing  score 100.0

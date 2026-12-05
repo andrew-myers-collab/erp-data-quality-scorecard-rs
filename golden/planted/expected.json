@@ -1,0 +1,405 @@
+{
+  "as_of": "2026-06-30",
+  "overall": 94.0,
+  "grade": "B",
+  "dimensions": {
+    "Completeness": 94.6,
+    "Consistency": 97.0,
+    "Timeliness": 50.0,
+    "Uniqueness": 95.9,
+    "Validity": 95.0
+  },
+  "tables": {
+    "customers": 94.0,
+    "items": 93.6,
+    "order_lines": 98.4,
+    "orders": 97.8,
+    "price_list": 75.0
+  },
+  "checks": [
+    {
+      "key": "DQ012:price_list.effective_date",
+      "rule": "DQ012",
+      "table": "price_list",
+      "weight": 1,
+      "rows": 1,
+      "failing": 1,
+      "score": 0.0,
+      "samples": []
+    },
+    {
+      "key": "DQ001:customers.email",
+      "rule": "DQ001",
+      "table": "customers",
+      "weight": 1,
+      "rows": 500,
+      "failing": 140,
+      "score": 72.0,
+      "samples": [
+        12,
+        21,
+        24,
+        26,
+        31
+      ]
+    },
+    {
+      "key": "DQ007:items.uom",
+      "rule": "DQ007",
+      "table": "items",
+      "weight": 2,
+      "rows": 300,
+      "failing": 36,
+      "score": 88.0,
+      "samples": [
+        8,
+        10,
+        19,
+        28,
+        49
+      ]
+    },
+    {
+      "key": "DQ008:customers.email",
+      "rule": "DQ008",
+      "table": "customers",
+      "weight": 2,
+      "rows": 360,
+      "failing": 33,
+      "score": 90.8,
+      "samples": [
+        10,
+        18,
+        66,
+        105,
+        111
+      ]
+    },
+    {
+      "key": "DQ008:customers.postal_code",
+      "rule": "DQ008",
+      "table": "customers",
+      "weight": 2,
+      "rows": 500,
+      "failing": 42,
+      "score": 91.6,
+      "samples": [
+        2,
+        5,
+        9,
+        13,
+        19
+      ]
+    },
+    {
+      "key": "DQ005:orders.customer_id",
+      "rule": "DQ005",
+      "table": "orders",
+      "weight": 3,
+      "rows": 1200,
+      "failing": 63,
+      "score": 94.8,
+      "samples": [
+        1,
+        3,
+        22,
+        60,
+        67
+      ]
+    },
+    {
+      "key": "DQ003:items.sku",
+      "rule": "DQ003",
+      "table": "items",
+      "weight": 3,
+      "rows": 300,
+      "failing": 15,
+      "score": 95.0,
+      "samples": [
+        35,
+        67,
+        83,
+        134,
+        135
+      ]
+    },
+    {
+      "key": "DQ003:customers.customer_name+postal_code",
+      "rule": "DQ003",
+      "table": "customers",
+      "weight": 3,
+      "rows": 500,
+      "failing": 24,
+      "score": 95.2,
+      "samples": [
+        134,
+        153,
+        163,
+        208,
+        318
+      ]
+    },
+    {
+      "key": "DQ006:items.item_id",
+      "rule": "DQ006",
+      "table": "items",
+      "weight": 1,
+      "rows": 300,
+      "failing": 40,
+      "score": 86.7,
+      "samples": [
+        15,
+        25,
+        26,
+        27,
+        40
+      ]
+    },
+    {
+      "key": "DQ004:customers.customer_name+postal_code",
+      "rule": "DQ004",
+      "table": "customers",
+      "weight": 2,
+      "rows": 500,
+      "failing": 30,
+      "score": 94.0,
+      "samples": [
+        100,
+        102,
+        141,
+        155,
+        168
+      ]
+    },
+    {
+      "key": "DQ009:items.unit_cost",
+      "rule": "DQ009",
+      "table": "items",
+      "weight": 2,
+      "rows": 300,
+      "failing": 18,
+      "score": 94.0,
+      "samples": [
+        14,
+        34,
+        36,
+        51,
+        56
+      ]
+    },
+    {
+      "key": "DQ001:customers.customer_name",
+      "rule": "DQ001",
+      "table": "customers",
+      "weight": 3,
+      "rows": 500,
+      "failing": 18,
+      "score": 96.4,
+      "samples": [
+        20,
+        25,
+        30,
+        38,
+        45
+      ]
+    },
+    {
+      "key": "DQ007:customers.country_code",
+      "rule": "DQ007",
+      "table": "customers",
+      "weight": 2,
+      "rows": 500,
+      "failing": 27,
+      "score": 94.6,
+      "samples": [
+        4,
+        16,
+        55,
+        108,
+        118
+      ]
+    },
+    {
+      "key": "DQ002:customers.city",
+      "rule": "DQ002",
+      "table": "customers",
+      "weight": 1,
+      "rows": 500,
+      "failing": 51,
+      "score": 89.8,
+      "samples": [
+        1,
+        14,
+        27,
+        28,
+        35
+      ]
+    },
+    {
+      "key": "DQ005:order_lines.item_id",
+      "rule": "DQ005",
+      "table": "order_lines",
+      "weight": 3,
+      "rows": 3000,
+      "failing": 90,
+      "score": 97.0,
+      "samples": [
+        261,
+        312,
+        332,
+        355,
+        363
+      ]
+    },
+    {
+      "key": "DQ010:orders.order_date<=ship_date",
+      "rule": "DQ010",
+      "table": "orders",
+      "weight": 2,
+      "rows": 1179,
+      "failing": 39,
+      "score": 96.7,
+      "samples": [
+        42,
+        45,
+        128,
+        186,
+        187
+      ]
+    },
+    {
+      "key": "DQ009:customers.credit_limit",
+      "rule": "DQ009",
+      "table": "customers",
+      "weight": 2,
+      "rows": 488,
+      "failing": 15,
+      "score": 96.9,
+      "samples": [
+        11,
+        15,
+        17,
+        56,
+        81
+      ]
+    },
+    {
+      "key": "DQ011:customers.credit_limit",
+      "rule": "DQ011",
+      "table": "customers",
+      "weight": 2,
+      "rows": 500,
+      "failing": 12,
+      "score": 97.6,
+      "samples": [
+        82,
+        109,
+        156,
+        167,
+        174
+      ]
+    },
+    {
+      "key": "DQ009:order_lines.qty",
+      "rule": "DQ009",
+      "table": "order_lines",
+      "weight": 2,
+      "rows": 3000,
+      "failing": 54,
+      "score": 98.2,
+      "samples": [
+        40,
+        234,
+        301,
+        312,
+        478
+      ]
+    },
+    {
+      "key": "DQ008:orders.order_date",
+      "rule": "DQ008",
+      "table": "orders",
+      "weight": 2,
+      "rows": 1200,
+      "failing": 21,
+      "score": 98.3,
+      "samples": [
+        154,
+        246,
+        286,
+        332,
+        343
+      ]
+    },
+    {
+      "key": "DQ001:customers.phone",
+      "rule": "DQ001",
+      "table": "customers",
+      "weight": 1,
+      "rows": 500,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ001:orders.order_date",
+      "rule": "DQ001",
+      "table": "orders",
+      "weight": 3,
+      "rows": 1200,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ004:items.sku",
+      "rule": "DQ004",
+      "table": "items",
+      "weight": 2,
+      "rows": 300,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ005:order_lines.order_id",
+      "rule": "DQ005",
+      "table": "order_lines",
+      "weight": 3,
+      "rows": 3000,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ005:price_list.item_id",
+      "rule": "DQ005",
+      "table": "price_list",
+      "weight": 3,
+      "rows": 300,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ007:orders.status",
+      "rule": "DQ007",
+      "table": "orders",
+      "weight": 2,
+      "rows": 1200,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ012:customers.updated_at",
+      "rule": "DQ012",
+      "table": "customers",
+      "weight": 1,
+      "rows": 1,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    }
+  ]
+}

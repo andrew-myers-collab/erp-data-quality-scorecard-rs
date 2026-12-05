@@ -1,0 +1,14 @@
+As of: 2026-06-30
+Overall score: 65.4  Grade: D
+Dimensions:
+  Completeness: 66.0
+  Consistency: 50.0
+  Timeliness: 50.0
+  Uniqueness: 78.3
+  Validity: 66.2
+Worst 5 checks (by weight x points lost):
+  DQ005:lots.vendor  2 of 5 failing  score 60.0
+  DQ011:lots.kind  3 of 6 failing  score 50.0
+  DQ001:notes.body  2 of 4 failing  score 50.0
+  DQ010:lots.made<=used  2 of 3 failing  score 33.3
+  DQ011:notes.tag  1 of 3 failing  score 66.7

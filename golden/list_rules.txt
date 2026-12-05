@@ -1,0 +1,14 @@
+ID     Name                            Dimension     Weight
+DQ001  Null or empty required field    Completeness  3
+DQ002  Placeholder value               Completeness  1
+DQ003  Exact duplicate key             Uniqueness    3
+DQ004  Near duplicate key              Uniqueness    2
+DQ005  Orphan record                   Consistency   3
+DQ006  Parent without children         Consistency   1
+DQ007  Invalid code                    Validity      2
+DQ008  Format violation                Validity      2
+DQ009  Out of range                    Validity      2
+DQ010  Date order                      Consistency   2
+DQ011  Mixed storage types             Validity      2
+DQ012  Stale table                     Timeliness    1
+Note: DQ001 optional columns use weight 1.

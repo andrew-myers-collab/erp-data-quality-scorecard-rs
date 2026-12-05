@@ -1,0 +1,14 @@
+As of: 2026-06-30
+Overall score: 94.0  Grade: B
+Dimensions:
+  Completeness: 94.6
+  Consistency: 97.0
+  Timeliness: 50.0
+  Uniqueness: 95.9
+  Validity: 95.0
+Worst 5 checks (by weight x points lost):
+  DQ012:price_list.effective_date  1 of 1 failing  score 0.0
+  DQ001:customers.email  140 of 500 failing  score 72.0
+  DQ007:items.uom  36 of 300 failing  score 88.0
+  DQ008:customers.email  33 of 360 failing  score 90.8
+  DQ008:customers.postal_code  42 of 500 failing  score 91.6

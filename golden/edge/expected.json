@@ -1,0 +1,315 @@
+{
+  "as_of": "2026-06-30",
+  "overall": 65.4,
+  "grade": "D",
+  "dimensions": {
+    "Completeness": 66.0,
+    "Consistency": 50.0,
+    "Timeliness": 50.0,
+    "Uniqueness": 78.3,
+    "Validity": 66.2
+  },
+  "tables": {
+    "lots": 59.8,
+    "notes": 63.0,
+    "stale": 0.0,
+    "vendors": 74.6
+  },
+  "checks": [
+    {
+      "key": "DQ005:lots.vendor",
+      "rule": "DQ005",
+      "table": "lots",
+      "weight": 5,
+      "rows": 5,
+      "failing": 2,
+      "score": 60.0,
+      "samples": [
+        "3.25",
+        "5.5"
+      ]
+    },
+    {
+      "key": "DQ011:lots.kind",
+      "rule": "DQ011",
+      "table": "lots",
+      "weight": 4,
+      "rows": 6,
+      "failing": 3,
+      "score": 50.0,
+      "samples": [
+        "3.25",
+        "4.0",
+        "6.0"
+      ]
+    },
+    {
+      "key": "DQ001:notes.body",
+      "rule": "DQ001",
+      "table": "notes",
+      "weight": 3,
+      "rows": 4,
+      "failing": 2,
+      "score": 50.0,
+      "samples": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "DQ010:lots.made<=used",
+      "rule": "DQ010",
+      "table": "lots",
+      "weight": 2,
+      "rows": 3,
+      "failing": 2,
+      "score": 33.3,
+      "samples": [
+        "1.5",
+        "6.0"
+      ]
+    },
+    {
+      "key": "DQ011:notes.tag",
+      "rule": "DQ011",
+      "table": "notes",
+      "weight": 4,
+      "rows": 3,
+      "failing": 1,
+      "score": 66.7,
+      "samples": [
+        2
+      ]
+    },
+    {
+      "key": "DQ007:lots.kind",
+      "rule": "DQ007",
+      "table": "lots",
+      "weight": 2,
+      "rows": 6,
+      "failing": 3,
+      "score": 50.0,
+      "samples": [
+        "3.25",
+        "5.5",
+        "6.0"
+      ]
+    },
+    {
+      "key": "DQ009:lots.grams",
+      "rule": "DQ009",
+      "table": "lots",
+      "weight": 2,
+      "rows": 4,
+      "failing": 2,
+      "score": 50.0,
+      "samples": [
+        "2.0",
+        "4.0"
+      ]
+    },
+    {
+      "key": "DQ011:vendors.score",
+      "rule": "DQ011",
+      "table": "vendors",
+      "weight": 4,
+      "rows": 8,
+      "failing": 2,
+      "score": 75.0,
+      "samples": [
+        "V-05",
+        "V-07"
+      ]
+    },
+    {
+      "key": "DQ012:stale.d",
+      "rule": "DQ012",
+      "table": "stale",
+      "weight": 1,
+      "rows": 1,
+      "failing": 1,
+      "score": 0.0,
+      "samples": []
+    },
+    {
+      "key": "DQ001:vendors.name",
+      "rule": "DQ001",
+      "table": "vendors",
+      "weight": 3,
+      "rows": 9,
+      "failing": 2,
+      "score": 77.8,
+      "samples": [
+        "V-04",
+        "V-05"
+      ]
+    },
+    {
+      "key": "DQ003:vendors.name",
+      "rule": "DQ003",
+      "table": "vendors",
+      "weight": 3,
+      "rows": 9,
+      "failing": 2,
+      "score": 77.8,
+      "samples": [
+        "V-03",
+        "V-07"
+      ]
+    },
+    {
+      "key": "DQ004:vendors.name",
+      "rule": "DQ004",
+      "table": "vendors",
+      "weight": 2,
+      "rows": 9,
+      "failing": 3,
+      "score": 66.7,
+      "samples": [
+        "V-02",
+        "V-03",
+        "V\u00e9-09"
+      ]
+    },
+    {
+      "key": "DQ006:vendors.code",
+      "rule": "DQ006",
+      "table": "vendors",
+      "weight": 1,
+      "rows": 9,
+      "failing": 6,
+      "score": 33.3,
+      "samples": [
+        "V-04",
+        "V-05",
+        "V-06",
+        "V-07",
+        "V\u00e9-08"
+      ]
+    },
+    {
+      "key": "DQ008:lots.made",
+      "rule": "DQ008",
+      "table": "lots",
+      "weight": 2,
+      "rows": 6,
+      "failing": 2,
+      "score": 66.7,
+      "samples": [
+        "3.25",
+        "5.5"
+      ]
+    },
+    {
+      "key": "DQ009:vendors.score",
+      "rule": "DQ009",
+      "table": "vendors",
+      "weight": 2,
+      "rows": 6,
+      "failing": 2,
+      "score": 66.7,
+      "samples": [
+        "V-01",
+        "V\u00e9-09"
+      ]
+    },
+    {
+      "key": "DQ002:vendors.note",
+      "rule": "DQ002",
+      "table": "vendors",
+      "weight": 1,
+      "rows": 8,
+      "failing": 5,
+      "score": 37.5,
+      "samples": [
+        "V-02",
+        "V-03",
+        "V-05",
+        "V\u00e9-08",
+        "V\u00e9-09"
+      ]
+    },
+    {
+      "key": "DQ001:notes.tag",
+      "rule": "DQ001",
+      "table": "notes",
+      "weight": 2,
+      "rows": 4,
+      "failing": 1,
+      "score": 75.0,
+      "samples": [
+        4
+      ]
+    },
+    {
+      "key": "DQ003:lots.kind",
+      "rule": "DQ003",
+      "table": "lots",
+      "weight": 3,
+      "rows": 6,
+      "failing": 1,
+      "score": 83.3,
+      "samples": [
+        "2.0"
+      ]
+    },
+    {
+      "key": "DQ001:vendors.note",
+      "rule": "DQ001",
+      "table": "vendors",
+      "weight": 2,
+      "rows": 9,
+      "failing": 2,
+      "score": 77.8,
+      "samples": [
+        "V-04",
+        "V-07"
+      ]
+    },
+    {
+      "key": "DQ007:vendors.region",
+      "rule": "DQ007",
+      "table": "vendors",
+      "weight": 2,
+      "rows": 9,
+      "failing": 2,
+      "score": 77.8,
+      "samples": [
+        "V\u00e9-08",
+        "V\u00e9-09"
+      ]
+    },
+    {
+      "key": "DQ004:lots.kind",
+      "rule": "DQ004",
+      "table": "lots",
+      "weight": 2,
+      "rows": 6,
+      "failing": 1,
+      "score": 83.3,
+      "samples": [
+        "3.25"
+      ]
+    },
+    {
+      "key": "DQ008:vendors.code",
+      "rule": "DQ008",
+      "table": "vendors",
+      "weight": 2,
+      "rows": 9,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ012:vendors.seen",
+      "rule": "DQ012",
+      "table": "vendors",
+      "weight": 1,
+      "rows": 1,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    }
+  ]
+}

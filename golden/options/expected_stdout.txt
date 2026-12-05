@@ -1,0 +1,15 @@
+As of: 2026-01-01
+Overall score: 96.3  Grade: A
+Dimensions:
+  Completeness: 97.7
+  Consistency: 97.0
+  Timeliness: 100.0
+  Uniqueness: 95.9
+  Validity: 95.0
+Worst 5 checks (by weight x points lost):
+  DQ007:items.uom  36 of 300 failing  score 88.0
+  DQ008:customers.email  33 of 360 failing  score 90.8
+  DQ008:customers.postal_code  42 of 500 failing  score 91.6
+  DQ005:orders.customer_id  63 of 1200 failing  score 94.8
+  DQ003:items.sku  15 of 300 failing  score 95.0
+FAIL: overall 96.3 is below 99

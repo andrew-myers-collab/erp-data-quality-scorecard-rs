@@ -1,0 +1,40 @@
+{
+  "failing": {
+    "DQ001:customers.customer_name": 18,
+    "DQ001:customers.email": 140,
+    "DQ001:customers.phone": 0,
+    "DQ002:customers.city": 51,
+    "DQ003:customers.customer_name+postal_code": 24,
+    "DQ004:customers.customer_name+postal_code": 30,
+    "DQ007:customers.country_code": 27,
+    "DQ008:customers.postal_code": 42,
+    "DQ008:customers.email": 33,
+    "DQ009:customers.credit_limit": 15,
+    "DQ011:customers.credit_limit": 12,
+    "DQ012:customers.updated_at": 0,
+    "DQ003:items.sku": 15,
+    "DQ004:items.sku": 0,
+    "DQ007:items.uom": 36,
+    "DQ009:items.unit_cost": 18,
+    "DQ001:orders.order_date": 0,
+    "DQ007:orders.status": 0,
+    "DQ008:orders.order_date": 21,
+    "DQ010:orders.order_date<=ship_date": 39,
+    "DQ009:order_lines.qty": 54,
+    "DQ012:price_list.effective_date": 1,
+    "DQ005:orders.customer_id": 63,
+    "DQ005:order_lines.order_id": 0,
+    "DQ005:order_lines.item_id": 90,
+    "DQ006:items.item_id": 40,
+    "DQ005:price_list.item_id": 0
+  },
+  "controls": [
+    "DQ001:customers.phone",
+    "DQ012:customers.updated_at",
+    "DQ004:items.sku",
+    "DQ001:orders.order_date",
+    "DQ007:orders.status",
+    "DQ005:order_lines.order_id",
+    "DQ005:price_list.item_id"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "as_of": "2026-03-31",
+  "overall": 100.0,
+  "grade": "A",
+  "dimensions": {
+    "Completeness": 100.0,
+    "Consistency": 100.0,
+    "Timeliness": 100.0,
+    "Uniqueness": 100.0,
+    "Validity": 100.0
+  },
+  "tables": {
+    "moves": 100.0,
+    "parts": 100.0
+  },
+  "checks": [
+    {
+      "key": "DQ001:moves.ref",
+      "rule": "DQ001",
+      "table": "moves",
+      "weight": 1,
+      "rows": 5,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ001:moves.start_date",
+      "rule": "DQ001",
+      "table": "moves",
+      "weight": 3,
+      "rows": 5,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ001:parts.sku",
+      "rule": "DQ001",
+      "table": "parts",
+      "weight": 3,
+      "rows": 4,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ001:parts.uom",
+      "rule": "DQ001",
+      "table": "parts",
+      "weight": 3,
+      "rows": 4,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ002:parts.sku",
+      "rule": "DQ002",
+      "table": "parts",
+      "weight": 1,
+      "rows": 4,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ003:parts.sku",
+      "rule": "DQ003",
+      "table": "parts",
+      "weight": 3,
+      "rows": 4,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ004:parts.sku",
+      "rule": "DQ004",
+      "table": "parts",
+      "weight": 2,
+      "rows": 4,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ005:moves.part_id",
+      "rule": "DQ005",
+      "table": "moves",
+      "weight": 3,
+      "rows": 5,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ006:parts.part_id",
+      "rule": "DQ006",
+      "table": "parts",
+      "weight": 1,
+      "rows": 4,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ007:moves.status",
+      "rule": "DQ007",
+      "table": "moves",
+      "weight": 2,
+      "rows": 5,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ007:parts.uom",
+      "rule": "DQ007",
+      "table": "parts",
+      "weight": 2,
+      "rows": 4,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ008:parts.made",
+      "rule": "DQ008",
+      "table": "parts",
+      "weight": 2,
+      "rows": 4,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ008:parts.sku",
+      "rule": "DQ008",
+      "table": "parts",
+      "weight": 2,
+      "rows": 4,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ009:moves.qty",
+      "rule": "DQ009",
+      "table": "moves",
+      "weight": 2,
+      "rows": 5,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ009:parts.cost",
+      "rule": "DQ009",
+      "table": "parts",
+      "weight": 2,
+      "rows": 4,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ010:moves.start_date<=end_date",
+      "rule": "DQ010",
+      "table": "moves",
+      "weight": 2,
+      "rows": 5,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ011:parts.cost",
+      "rule": "DQ011",
+      "table": "parts",
+      "weight": 2,
+      "rows": 4,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ012:moves.end_date",
+      "rule": "DQ012",
+      "table": "moves",
+      "weight": 1,
+      "rows": 1,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    },
+    {
+      "key": "DQ012:parts.made",
+      "rule": "DQ012",
+      "table": "parts",
+      "weight": 1,
+      "rows": 1,
+      "failing": 0,
+      "score": 100.0,
+      "samples": []
+    }
+  ]
+}

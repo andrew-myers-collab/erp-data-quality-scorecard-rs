@@ -1,0 +1,124 @@
+{
+  "as_of": "2026-06-30",
+  "tables": {
+    "customers": {
+      "pk": "customer_id",
+      "required": [
+        "customer_name"
+      ],
+      "optional": [
+        "email",
+        "phone"
+      ],
+      "text_columns": [
+        "city"
+      ],
+      "duplicate_key": [
+        "customer_name",
+        "postal_code"
+      ],
+      "codes": {
+        "country_code": [
+          "US",
+          "CA",
+          "MX"
+        ]
+      },
+      "formats": {
+        "postal_code": "^\\d{5}(-\\d{4})?$",
+        "email": "^[^@\\s]+@[^@\\s]+\\.[a-z]+$"
+      },
+      "ranges": {
+        "credit_limit": {
+          "min": 0
+        }
+      },
+      "mixed_types": [
+        "credit_limit"
+      ],
+      "freshness": {
+        "column": "updated_at",
+        "max_age_days": 30
+      }
+    },
+    "items": {
+      "pk": "item_id",
+      "duplicate_key": [
+        "sku"
+      ],
+      "codes": {
+        "uom": {
+          "table": "uom_codes",
+          "column": "code"
+        }
+      },
+      "ranges": {
+        "unit_cost": {
+          "min": 0.01
+        }
+      }
+    },
+    "orders": {
+      "pk": "order_id",
+      "required": [
+        "order_date"
+      ],
+      "codes": {
+        "status": [
+          "OPEN",
+          "SHIPPED",
+          "CLOSED",
+          "CANCELLED"
+        ]
+      },
+      "formats": {
+        "order_date": "@date"
+      }
+    },
+    "order_lines": {
+      "pk": "line_id",
+      "ranges": {
+        "qty": {
+          "min": 1
+        }
+      }
+    },
+    "price_list": {
+      "pk": "price_id",
+      "freshness": {
+        "column": "effective_date",
+        "max_age_days": 90
+      }
+    }
+  },
+  "relations": [
+    {
+      "child": "orders.customer_id",
+      "parent": "customers.customer_id",
+      "expect_children": false
+    },
+    {
+      "child": "order_lines.order_id",
+      "parent": "orders.order_id",
+      "expect_children": false
+    },
+    {
+      "child": "order_lines.item_id",
+      "parent": "items.item_id",
+      "expect_children": true
+    },
+    {
+      "child": "price_list.item_id",
+      "parent": "items.item_id",
+      "expect_children": false
+    }
+  ],
+  "date_order": [
+    {
+      "table": "orders",
+      "first": "order_date",
+      "second": "ship_date"
+    }
+  ],
+  "weights": {}
+}

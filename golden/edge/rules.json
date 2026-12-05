@@ -1,0 +1,103 @@
+{
+  "as_of": "2026-06-30",
+  "tables": {
+    "vendors": {
+      "pk": "code",
+      "required": [
+        "name"
+      ],
+      "optional": [
+        "note"
+      ],
+      "text_columns": [
+        "note"
+      ],
+      "duplicate_key": [
+        "name"
+      ],
+      "codes": {
+        "region": [
+          "N",
+          "S",
+          "E"
+        ]
+      },
+      "formats": {
+        "code": "V\\w?-\\d+"
+      },
+      "ranges": {
+        "score": {
+          "min": 2,
+          "max": 5
+        }
+      },
+      "mixed_types": [
+        "score"
+      ],
+      "freshness": {
+        "column": "seen",
+        "max_age_days": 29
+      }
+    },
+    "lots": {
+      "pk": "lot_no",
+      "duplicate_key": [
+        "kind"
+      ],
+      "codes": {
+        "kind": [
+          1,
+          "A"
+        ]
+      },
+      "formats": {
+        "made": "@date"
+      },
+      "ranges": {
+        "grams": {
+          "min": 0,
+          "max": 999.5
+        }
+      },
+      "mixed_types": [
+        "kind"
+      ]
+    },
+    "notes": {
+      "required": [
+        "body"
+      ],
+      "optional": [
+        "tag"
+      ],
+      "mixed_types": [
+        "tag"
+      ]
+    },
+    "stale": {
+      "freshness": {
+        "column": "d",
+        "max_age_days": 365
+      }
+    }
+  },
+  "relations": [
+    {
+      "child": "lots.vendor",
+      "parent": "vendors.code",
+      "expect_children": true
+    }
+  ],
+  "date_order": [
+    {
+      "table": "lots",
+      "first": "made",
+      "second": "used"
+    }
+  ],
+  "weights": {
+    "DQ005": 5,
+    "DQ001.optional": 2,
+    "DQ011": 4
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "as_of": "2026-03-31",
+  "tables": {
+    "parts": {
+      "pk": "part_id",
+      "required": [
+        "sku",
+        "uom"
+      ],
+      "text_columns": [
+        "sku"
+      ],
+      "duplicate_key": [
+        "sku"
+      ],
+      "codes": {
+        "uom": {
+          "table": "units",
+          "column": "code"
+        }
+      },
+      "formats": {
+        "made": "@date",
+        "sku": "^DEMO-\\d{4}$"
+      },
+      "ranges": {
+        "cost": {
+          "min": 0.01,
+          "max": 100
+        }
+      },
+      "mixed_types": [
+        "cost"
+      ],
+      "freshness": {
+        "column": "made",
+        "max_age_days": 60
+      }
+    },
+    "moves": {
+      "pk": "move_id",
+      "required": [
+        "start_date"
+      ],
+      "optional": [
+        "ref"
+      ],
+      "codes": {
+        "status": [
+          "OPEN",
+          "DONE"
+        ]
+      },
+      "ranges": {
+        "qty": {
+          "min": 1
+        }
+      },
+      "freshness": {
+        "column": "end_date",
+        "max_age_days": 30
+      }
+    }
+  },
+  "relations": [
+    {
+      "child": "moves.part_id",
+      "parent": "parts.part_id",
+      "expect_children": true
+    }
+  ],
+  "date_order": [
+    {
+      "table": "moves",
+      "first": "start_date",
+      "second": "end_date"
+    }
+  ]
+}
