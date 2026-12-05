@@ -1,5 +1,7 @@
 # erp-data-quality-scorecard-rs
 
+[![ci](https://github.com/andrew-myers-collab/erp-data-quality-scorecard-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/erp-data-quality-scorecard-rs/actions/workflows/ci.yml)
+
 ERP master and transaction data decay through duplicates, orphan rows, invalid codes, and empty fields, and nobody can say how bad it is. This tool profiles a SQLite database against a JSON rule file. It runs 12 checks, computes a weighted score from 0 to 100 per check, table, and dimension, prints a summary, and writes a JSON report. It is a Rust port of the Python project `erp-data-quality-scorecard`, with the same rules, rule IDs, formulas, rounding, and exit codes, so that a reader can compare the two implementations.
 
 ## Quick start
